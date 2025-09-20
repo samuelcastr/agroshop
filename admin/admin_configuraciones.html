@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Configuraciones - AgroTech Admin</title>
+  <link rel="icon" href="/acses/logo.png" type="image/png">   
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans transition-colors duration-300">
+
+  <div class="flex min-h-screen">
+    <!-- Menú lateral -->
+    <aside class="w-64 bg-green-700 text-white p-6 shadow-lg">
+      <h2 class="text-2xl font-bold mb-8">🌱 AgroTech Admin</h2>
+      <ul class="space-y-4">
+        <li><a href="/admin/admin_dashboard.html" class="block hover:text-yellow-400">Dashboard</a></li>
+        <li><a href="/admin/admin_usuarios.html" class="block hover:text-yellow-400">Usuarios</a></li>
+        <li><a href="/admin/admin_productos.html" class="block hover:text-yellow-400">Productos</a></li>
+        <li><a href="/admin/admin_alertas.html" class="block hover:text-yellow-400">Alertas</a></li>
+        <li><a href="/admin/admin_reportes.html" class="block hover:text-yellow-400">Reportes</a></li>
+        <li><a href="/admin/admin_configuraciones.html" class="block hover:text-yellow-400">Configuraciones</a></li>
+        <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+      </ul>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="flex-1 p-10">
+      <h1 class="text-3xl font-bold mb-6">⚙️ Configuraciones del Sistema</h1>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-white p-6 rounded-xl shadow-lg">
+
+        <!-- Modo tema -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">🌙 Tema</h2>
+          <button id="toggle-theme" class="px-4 py-2 rounded-lg bg-green-600 text-white">
+            Activar Modo Oscuro
+          </button>
+        </div>
+
+        <!-- Tamaño fuente -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">🔤 Tamaño de Fuente</h2>
+          <select id="font-size" class="p-2 border rounded-lg w-full">
+            <option value="text-sm">Pequeño</option>
+            <option value="text-base" selected>Mediano</option>
+            <option value="text-lg">Grande</option>
+            <option value="text-xl">Extra Grande</option>
+          </select>
+        </div>
+
+        <!-- Frecuencia notificaciones -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">⏱️ Frecuencia de Notificaciones</h2>
+          <select class="p-2 border rounded-lg w-full">
+            <option>Cada 15 minutos</option>
+            <option>Cada 30 minutos</option>
+            <option>Cada hora</option>
+            <option>Manual</option>
+          </select>
+        </div>
+
+        <!-- Lenguaje -->
+        <div>
+          <h2 class="text-xl font-semibold mb-2">🌐 Idioma del Panel</h2>
+          <select class="p-2 border rounded-lg w-full">
+            <option selected>Español</option>
+            <option>Inglés</option>
+          </select>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS para tema y fuente -->
+  <script>
+    const toggleThemeBtn = document.getElementById("toggle-theme");
+    const fontSizeSelector = document.getElementById("font-size");
+    let dark = false;
+
+    toggleThemeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("bg-gray-900");
+      document.body.classList.toggle("text-white");
+      document.body.classList.toggle("bg-gray-100");
+      document.body.classList.toggle("text-gray-800");
+      dark = !dark;
+      toggleThemeBtn.textContent = dark ? "Desactivar Modo Oscuro" : "Activar Modo Oscuro";
+    });
+
+    fontSizeSelector.addEventListener("change", () => {
+      document.body.classList.remove("text-sm", "text-base", "text-lg", "text-xl");
+      document.body.classList.add(fontSizeSelector.value);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" class="transition-colors duration-500">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configuraciones - AgroTech</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/acses/logo.png" type="image/png">
+  <script src="/configuracion/configuraciones.js" defer></script>
+</head>
+<body id="body" class="bg-gray-100 text-gray-900 transition-colors duration-500">
+
+  <div class="flex min-h-screen">
+    <!-- Menú lateral -->
+  <aside class="w-64 bg-green-700 text-white min-h-screen p-5">
+    <h2 class="text-2xl font-bold mb-8">🌱 AgroTech</h2>
+    <nav>
+      <ul class="space-y-4">
+        <li><a href="/dashboard/dashboard.html" class="block hover:text-yellow-400">🏠 Inicio</a></li>
+        <li><a href="/productos/productos.html" class="block hover:text-yellow-400">🛒 Productos</a></li>
+        <li><a href="/configuracion/configuracion.html" class="block hover:text-yellow-400">⚙️ Configuración</a></li>
+        <li><a href="/perfil/perfil.html" class="block hover:text-yellow-400">👤 Perfil</a></li>
+        <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+    <!-- Contenido principal -->
+    <main class="flex-1 p-10">
+      <h1 class="text-3xl font-bold mb-6">⚙️ Configuraciones</h1>
+
+      <!-- Modo oscuro/claro -->
+      <div class="mb-6">
+        <h2 class="text-xl font-semibold mb-2">Tema</h2>
+        <button id="toggle-theme" class="px-4 py-2 rounded-lg bg-green-600 text-white">
+          🌞 Cambiar a Modo Oscuro
+        </button>
+      </div>
+
+      <!-- Tamaño de fuente -->
+      <div>
+        <h2 class="text-xl font-semibold mb-2">Tamaño de letra</h2>
+        <select id="font-size" class="p-2 border rounded-lg">
+          <option value="14px">Pequeño</option>
+          <option value="16px" selected>Mediano</option>
+          <option value="20px">Grande</option>
+          <option value="24px">Extra Grande</option>
+        </select>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

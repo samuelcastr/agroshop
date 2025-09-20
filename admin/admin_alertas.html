@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alertas - AgroTech Admin</title>
+  <link rel="icon" href="/acses/logo.png" type="image/png">   
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <div class="flex min-h-screen">
+    <!-- Menú lateral -->
+    <aside class="w-64 bg-green-700 text-white p-6 shadow-lg">
+      <h2 class="text-2xl font-bold mb-8">🌱 AgroTech Admin</h2>
+      <ul class="space-y-4">
+        <li><a href="/admin/admin_dashboard.html" class="block hover:text-yellow-400">Dashboard</a></li>
+        <li><a href="/admin/admin_usuarios.html" class="block hover:text-yellow-400">Usuarios</a></li>
+        <li><a href="/admin/admin_productos.html" class="block hover:text-yellow-400">Productos</a></li>
+        <li><a href="/admin/admin_alertas.html" class="block hover:text-yellow-400">Alertas</a></li>
+        <li><a href="/admin/admin_reportes.html" class="block hover:text-yellow-400">Reportes</a></li>
+        <li><a href="/admin/admin_configuraciones.html" class="block hover:text-yellow-400">Configuraciones</a></li>
+        <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+      </ul>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="flex-1 p-10">
+      <h1 class="text-3xl font-bold mb-6">🚨 Alertas del Sistema</h1>
+
+      <!-- Filtros -->
+      <div class="mb-6 flex flex-col md:flex-row items-center gap-4">
+        <select class="p-2 border rounded-lg w-full md:w-1/4">
+          <option value="">Tipo de alerta</option>
+          <option>Humedad</option>
+          <option>Temperatura</option>
+          <option>pH</option>
+        </select>
+        <select class="p-2 border rounded-lg w-full md:w-1/4">
+          <option value="">Estado</option>
+          <option>Pendiente</option>
+          <option>Revisada</option>
+          <option>Resuelta</option>
+        </select>
+        <input type="date" class="p-2 border rounded-lg w-full md:w-1/4"/>
+        <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg">
+          🔍 Filtrar
+        </button>
+      </div>
+
+      <!-- Tabla de alertas -->
+      <div class="bg-white rounded-xl shadow-lg overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-green-100">
+              <th class="py-3 px-4">Fecha</th>
+              <th class="py-3 px-4">Dispositivo</th>
+              <th class="py-3 px-4">Tipo</th>
+              <th class="py-3 px-4">Usuario</th>
+              <th class="py-3 px-4">Estado</th>
+              <th class="py-3 px-4 text-center">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t hover:bg-gray-50">
+              <td class="py-3 px-4">2025-08-28</td>
+              <td class="py-3 px-4">Sensor Riego #01</td>
+              <td class="py-3 px-4 text-red-600 font-semibold">Fuga de agua</td>
+              <td class="py-3 px-4">Carlos M.</td>
+              <td class="py-3 px-4">
+                <span class="bg-red-200 text-red-800 px-3 py-1 rounded-full text-sm">Pendiente</span>
+              </td>
+              <td class="py-3 px-4 text-center">
+                <button class="px-3 py-1 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm">Marcar como revisada</button>
+              </td>
+            </tr>
+            <tr class="border-t hover:bg-gray-50">
+              <td class="py-3 px-4">2025-08-27</td>
+              <td class="py-3 px-4">Sensor pH #11</td>
+              <td class="py-3 px-4 text-yellow-600 font-semibold">pH bajo</td>
+              <td class="py-3 px-4">Lucía R.</td>
+              <td class="py-3 px-4">
+                <span class="bg-yellow-200 text-yellow-800 px-3 py-1 rounded-full text-sm">En revisión</span>
+              </td>
+              <td class="py-3 px-4 text-center">
+                <button class="px-3 py-1 bg-green-600 text-white rounded hover:bg-green-700 text-sm">Marcar como resuelta</button>
+              </td>
+            </tr>
+            <tr class="border-t hover:bg-gray-50">
+              <td class="py-3 px-4">2025-08-25</td>
+              <td class="py-3 px-4">Sensor Temp #09</td>
+              <td class="py-3 px-4 text-blue-600 font-semibold">Temperatura alta</td>
+              <td class="py-3 px-4">Samuel C.</td>
+              <td class="py-3 px-4">
+                <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm">Resuelta</span>
+              </td>
+              <td class="py-3 px-4 text-center">
+                <button class="px-3 py-1 bg-gray-400 text-white rounded text-sm cursor-not-allowed" disabled>Finalizada</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

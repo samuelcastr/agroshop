@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Comprador - AgroTech</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="icon" href="/acses/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/comprador.css">
+</head>
+<body class="flex bg-gray-100">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-green-700 text-white min-h-screen p-5">
+    <h2 class="text-2xl font-bold mb-8">🌱 AgroTech</h2>
+    <nav>
+      <ul class="space-y-4">
+        <li><a href="/dashboard/dashboard.html" class="block hover:text-yellow-400">🏠 Inicio</a></li>
+        <li><a href="/productos/productos.html" class="block hover:text-yellow-400">🛒 Productos</a></li>
+        <li><a href="/configuracion/configuracion.html" class="block hover:text-yellow-400">⚙️ Configuración</a></li>
+        <li><a href="/perfil/perfil.html" class="block hover:text-yellow-400">👤 Perfil</a></li>
+        <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="flex-1 p-10">
+    <h1 class="text-3xl font-bold text-green-700">Bienvenido al Panel de Comprador</h1>
+    <p class="mt-4 text-gray-700">
+      Aquí podrás gestionar tus compras, configurar tus artículos y actualizar tu perfil.
+    </p>
+
+    <!-- Widgets de ejemplo -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h2 class="text-xl font-semibold">📦 Mis Compras</h2>
+        <p class="text-gray-600">Consulta y gestiona los artículos que adquiriste.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h2 class="text-xl font-semibold">⚙️ Configuración</h2>
+        <p class="text-gray-600">Controla tus dispositivos y artículos comprados.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h2 class="text-xl font-semibold">👤 Mi Perfil</h2>
+        <p class="text-gray-600">Actualiza tus datos personales y preferencias.</p>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

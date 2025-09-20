@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - AgroTech</title>
+  <link rel="icon" href="/acses/logo.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <div class="flex min-h-screen">
+    <!-- Menú lateral -->
+  <aside class="w-64 bg-green-700 text-white min-h-screen p-5">
+    <h2 class="text-2xl font-bold mb-8">🌱 AgroTech</h2>
+    <nav>
+      <ul class="space-y-4">
+        <li><a href="/dashboard/dashboard.html" class="block hover:text-yellow-400">🏠 Inicio</a></li>
+        <li><a href="/productos/productos.html" class="block hover:text-yellow-400">🛒 Productos</a></li>
+        <li><a href="/configuracion/configuracion.html" class="block hover:text-yellow-400">⚙️ Configuración</a></li>
+        <li><a href="/perfil/perfil.html" class="block hover:text-yellow-400">👤 Perfil</a></li>
+        <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+    <!-- Contenido principal -->
+    <main class="flex-1 p-10">
+      <div class="max-w-4xl mx-auto">
+        <!-- Encabezado perfil -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 flex items-center gap-6">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Foto de perfil" class="w-28 h-28 rounded-full border-4 border-green-500 shadow-md">
+          <div>
+            <h1 class="text-3xl font-bold text-gray-900">Alicia Fernández</h1>
+            <p class="text-green-700 text-lg">Desarrolladora Full Stack 🌐</p>
+            <p class="text-gray-600 mt-2">Apasionada por la tecnología agrícola y el desarrollo de soluciones digitales sostenibles.</p>
+          </div>
+        </div>
+
+        <!-- Información detallada -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+          <!-- Datos personales -->
+          <div class="bg-white rounded-2xl shadow-lg p-6">
+            <h2 class="text-xl font-semibold text-green-700 mb-4">📌 Información Personal</h2>
+            <ul class="space-y-3 text-gray-700">
+              <li><span class="font-bold">Edad:</span> 26 años</li>
+              <li><span class="font-bold">Correo:</span> alicia.fernandez@example.com</li>
+              <li><span class="font-bold">Teléfono:</span> +51 987 654 321</li>
+              <li><span class="font-bold">Ubicación:</span> Lima, Perú</li>
+            </ul>
+          </div>
+
+          <!-- Habilidades -->
+          <div class="bg-white rounded-2xl shadow-lg p-6">
+            <h2 class="text-xl font-semibold text-green-700 mb-4">💻 Habilidades</h2>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+              <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Python</span>
+              <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">TailwindCSS</span>
+              <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">React</span>
+              <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Node.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyectos recientes -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 mt-8">
+          <h2 class="text-xl font-semibold text-green-700 mb-4">📂 Proyectos Recientes</h2>
+          <ul class="space-y-3">
+            <li class="p-4 border rounded-lg hover:bg-green-50 transition">
+              🌾 Plataforma de gestión agrícola con IoT
+            </li>
+            <li class="p-4 border rounded-lg hover:bg-green-50 transition">
+              📊 Dashboard interactivo de ventas agrícolas
+            </li>
+            <li class="p-4 border rounded-lg hover:bg-green-50 transition">
+              🌍 Marketplace para productores locales
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

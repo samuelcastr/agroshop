@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - AgroTech</title>
+  <link rel="icon" href="/acses/logo.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex">
+
+  <!-- Menú lateral -->
+  <aside class="w-64 bg-green-700 text-white min-h-screen p-5">
+    <h2 class="text-2xl font-bold mb-8">🌱 AgroTech</h2>
+    <nav>
+      <ul class="space-y-4">
+        <li><a href="/dashboard/dashboard.html" class="block hover:text-yellow-400">🏠 Inicio</a></li>
+        <li><a href="/productos/productos.html" class="block hover:text-yellow-400">🛒 Productos</a></li>
+        <li><a href="/configuracion/configuracion.html" class="block hover:text-yellow-400">⚙️ Configuración</a></li>
+        <li><a href="/perfil/perfil.html" class="block hover:text-yellow-400">👤 Perfil</a></li>
+        <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Contenido -->
+  <main class="flex-1 p-10 bg-gray-100">
+    <h1 class="text-3xl font-bold mb-6">Gestión de Productos</h1>
+
+    <!-- Formulario para agregar productos -->
+    <form id="productoForm" class="bg-white p-6 rounded-lg shadow-md mb-6">
+      <div class="mb-4">
+        <label for="nombreProducto" class="block font-medium">Nombre del producto</label>
+        <input id="nombreProducto" type="text" required class="w-full p-2 border rounded">
+      </div>
+      <div class="mb-4">
+        <label for="tipoProducto" class="block font-medium">Tipo de producto</label>
+        <select id="tipoProducto" class="w-full p-2 border rounded">
+          <option value="Sistema de Riego">Sistema de Riego</option>
+          <option value="Sensor de Humedad">Sensor de Humedad</option>
+          <option value="Dron Agrícola">Dron Agrícola</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </div>
+      <div class="mb-4">
+        <label for="alertaProducto" class="block font-medium">Alerta asociada</label>
+        <input id="alertaProducto" type="text" required placeholder="Ej: Revisar tanque de agua" class="w-full p-2 border rounded">
+      </div>
+      <button type="submit" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Agregar Producto</button>
+    </form>
+
+    <!-- Lista de productos agregados -->
+    <div id="listaProductos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </main>
+
+  <script src="/productos/productos.js"></script>
+</body>
+</html>

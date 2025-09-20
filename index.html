@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroTech Solutions - Tienda Agrícola</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="icon" href="/acses/logo.png" type="image/png">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-green-700 text-white shadow-md fixed w-full z-10 top-0">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">🌱 AgroTech Solutions</h1>
+      <ul class="hidden md:flex gap-6">
+        <li><a href="#home" class="hover:text-yellow-400">Inicio</a></li>
+        <li><a href="#store" class="hover:text-yellow-400">Productos</a></li>
+        <li><a href="#panel" class="hover:text-yellow-400">Panel de Control</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="pt-24 text-center py-20 bg-gradient-to-r from-green-600 to-blue-600 text-white">
+    <h2 class="text-4xl font-bold mb-4">Tecnología Agrícola al Alcance de tu Mano</h2>
+    <p class="text-lg max-w-2xl mx-auto">Compra sensores, drones y sistemas de riego inteligentes para optimizar tus cultivos. Monitorea tus artículos comprados en el panel de control.</p>
+    <a href="#store" class="mt-6 inline-block bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition">Explorar Productos</a>
+  </section>
+
+  <!-- Tienda -->
+  <section id="store" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-10">🛒 Nuestros Productos</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Producto 1 -->
+      <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <img src="/acses/sensor_huedad.webp" alt="Sensor de Humedad" class="w-full h-40 object-cover rounded-lg mb-4">
+        <h4 class="text-xl font-semibold">Sensor de Humedad IoT</h4>
+        <p class="text-gray-600">Monitorea en tiempo real la humedad del suelo.</p>
+        <p class="text-green-700 font-bold mt-2">$120.000 COP</p>
+        <a href="/inicioSecion/login.html">
+          <button class="mt-4 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+            Comprar
+          </button>
+        </a>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <img src="/acses/dron_agricola.webp" alt="Drone Agrícola" class="w-full h-40 object-cover rounded-lg mb-4">
+        <h4 class="text-xl font-semibold">Drone Agrícola</h4>
+        <p class="text-gray-600">Supervisión aérea de cultivos con cámara HD.</p>
+        <p class="text-green-700 font-bold mt-2">$3.500.000 COP</p>
+        <a href="/inicioSecion/login.html">
+          <button class="mt-4 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+            Comprar
+          </button>
+        </a>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <img src="/acses/sistema_de_riego.avif" alt="Sistema de Riego Inteligente" class="w-full h-40 object-cover rounded-lg mb-4">
+        <h4 class="text-xl font-semibold">Sistema de Riego Inteligente</h4>
+        <p class="text-gray-600">Ahorra agua controlando el riego automáticamente.</p>
+        <p class="text-green-700 font-bold mt-2">$850.000 COP</p>
+        <a href="/inicioSecion/login.html">
+          <button class="mt-4 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+            Comprar
+          </button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panel de control -->
+  <section id="panel" class="bg-gray-100 py-16">
+    <h3 class="text-3xl font-bold text-center mb-10">📊 Panel de Control</h3>
+    <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-xl p-6">
+      <h4 class="text-xl font-semibold mb-4">Tus Artículos Comprados</h4>
+      <p class="text-gray-600">Inicia sesión para ver los productos adquiridos.</p>
+      <a href="/inicioSecion/login.html" class="mt-4 inline-block bg-yellow-400 text-black px-4 py-2 rounded-lg hover:bg-yellow-500 transition">
+        Ir al inicio de sesión
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-green-700 text-white py-6 text-center">
+    <p>&copy; 2025 AgroTech Solutions | Contacto: info@agrotech.com</p>
+  </footer>
+
+</body>
+</html>

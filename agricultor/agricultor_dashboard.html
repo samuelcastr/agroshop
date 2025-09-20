@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel Agricultor - AgroTech</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+  <link rel="icon" href="/acses/logo.png" type="image/png">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="flex bg-gray-100">
+
+ <!-- Botón "🌾 Agricultor" para abrir el sidebar -->
+<button id="open-sidebar" class="fixed top-4 left-4 z-50 bg-green-700 text-white px-4 py-2 rounded shadow-md font-bold text-xl">
+    🌾 Agricultor
+</button>
+
+<!-- Sidebar -->
+<aside id="sidebar" class="fixed inset-y-0 left-0 transform -translate-x-full transition-transform duration-300 ease-in-out w-64 bg-green-700 text-white p-5 z-40" aria-label="Menú lateral de navegación">
+    <div class="flex justify-between items-center mb-8">
+        <h2 class="text-2xl font-bold">🌾 Agricultor</h2>
+        <button id="close-sidebar" class="text-white hover:text-red-400 focus:outline-none" aria-label="Cerrar menú">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+    </div>
+    <nav>
+        <ul class="space-y-4">
+            <li><a href="/agricultor/agricultor_dashboard.html" class="block hover:text-yellow-400">🏠 Inicio</a></li>
+            <li><a href="/agricultor/cultivos.html" class="block hover:text-yellow-400">🌱 Cultivos</a></li>
+            <li><a href="#" class="block hover:text-yellow-400">📞 Contacto</a></li>
+            <li><a href="../index.html" class="block hover:text-red-400">🚪 Cerrar sesión</a></li>
+        </ul>
+    </nav>
+</aside>
+
+  <!-- Contenido principal -->
+  <main class="flex-1 p-10">
+
+    <!-- 7. Mensaje de bienvenida animado -->
+    <div id="mensaje-bienvenida" class="text-3xl font-bold text-green-700 text-center mb-8">
+      ¡Bienvenido a mi huerta inteligente!
+    </div>
+
+  </main>
+
+
+</body>
+<script src="/agricultor/agricultor_dashboard.js"></script>
+</html>
